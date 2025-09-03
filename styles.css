@@ -1,0 +1,72 @@
+body {
+    background-color: #f0f0f0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    color: #4CAF50;
+    font-size: 2.5em;
+}
+
+img {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border: 5px solid #4CAF50;
+    margin: 10px 0;
+}
+
+p, ul {
+    font-size: 1.1em;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+a {
+    color: #007BFF;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #0056b3;
+}
+
+h2 {
+    color: #4CAF50; /* Mesma cor do título principal */
+    font-size: 2em;
+    margin-top: 40px; /* Espaço acima da seção */
+    border-bottom: 2px solid #ccc; /* Linha sutil para separar o conteúdo */
+    padding-bottom: 10px;
+}
+
+ul {
+    list-style: none; /* Remove os marcadores padrão */
+    padding: 0;
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+li {
+    background-color: #fff; /* Fundo branco para cada projeto */
+    border-radius: 8px; /* Cantos levemente arredondados */
+    padding: 20px;
+    margin-bottom: 20px; /* Espaço entre projetos */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra suave para dar profundidade */
+    text-align: left; /* Alinha o texto à esquerda para facilitar a leitura */
+}
+
+h4 a {
+    color: #007BFF; /* Cor azul para os links */
+    text-decoration: none; /* Remove o sublinhado */
+    font-size: 1.5em;
+    transition: color 0.3s ease; /* Transição suave para hover */
+}
+
+h4 a:hover {
+    color: #0056b3; /* Cor mais escura ao passar o mouse */
+}
